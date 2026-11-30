@@ -1,0 +1,142 @@
+html, body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-image: url("https://i.ibb.co/s9wSjNn2/homepage.jpg"),
+    linear-gradient(to right, #DAB0F8 50%, #000000 50%);
+    background-size: contain;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-color: #000000;
+    min-height: 100vh;
+    margin: 0;
+}
+/*TV E CONTROLE*/
+#tv {
+    position:fixed;
+    top: 20px;
+    right: 20px;
+    width: 500px;
+    height: auto;
+}
+
+#controle {
+    position: fixed;
+    bottom: 0px;
+    left: 750px;
+    width: 600px;
+    height: auto;
+}
+
+h1 {
+    position:fixed;
+    right: 60px;
+    color: #B48CE8;
+    text-align: right;
+    margin-top: 320px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/*BOTOES DO CONTROLE*/
+a[href="sobre.html"],
+a[href="projetos.html"],
+p,
+#som {
+    text-decoration: none;
+    background: none;
+    border: none;
+    color: #B48CE8;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+a[href="sobre.html"] {
+    position:fixed;
+    right: 285px;
+    margin-top: 539px;
+}
+
+a[href="projetos.html"] {
+    position:fixed;
+    right: 316px;
+    margin-top: 492px;
+}
+
+#som {
+    cursor: pointer;
+    position:fixed;
+    right: 280px;
+    margin-top: 446px;
+}
+
+#B {
+    cursor: pointer;
+    position:fixed;
+    right: 256px;
+    margin-top: 456px;
+}
+
+/*REDES SOCIAIS*/
+#contatos{
+    color: #000000;
+    background-color:#693fa0;
+    border-radius: 8px;
+    padding: 6px 48px;
+    font-weight: bolder;
+    font-family:'Courier New', Courier, monospace;
+    position:fixed;
+    left: 30px;
+    margin-top: 200px;
+}
+.redes{
+    position: fixed;
+    left: 30px;
+    margin-top: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    
+}
+
+/*MUSICA*/
+#music {
+    color: #000000;
+    background-color:#693fa0;
+    border-radius: 8px;
+    padding: 6px 48px;
+    font-weight: bolder;
+    font-family:'Courier New', Courier, monospace;
+    position:fixed;
+    left: 30px;
+    margin-top: -40px;
+}
+
+.musica {
+    position: fixed;
+    top: 58px;
+    left: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#tocar,
+#pausar {
+    cursor: pointer;
+    border-radius: 8px;
+    background-color: #000000;
+    border: none;
+    color:#B48CE8;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#tocar {
+    padding: 8px 64px;
+}
+#pausar {
+    padding: 8px 84px;
+}
